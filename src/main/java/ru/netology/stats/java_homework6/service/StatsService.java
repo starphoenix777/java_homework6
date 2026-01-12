@@ -1,8 +1,6 @@
 package ru.netology.stats.java_homework6.service;
 
 
-import java.util.Arrays;
-
 public class StatsService {
 
     public int minSales(long[] sales) {
@@ -30,9 +28,13 @@ public class StatsService {
     }
 
     public long sumSales(long[] sales) {
+        long sum = 0;
 
-        return Arrays.stream(sales).sum();
+        for (int i = 0; i < sales.length; i++) {
+            sum = sum + sales[i];
+        }
 
+        return sum;
     }
 
     public long averageSales(long[] sales) {
